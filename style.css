@@ -4,8 +4,8 @@
     --black: #111311;
     --white: #ffffff;
     --off-white: #f5f7f5;
-    --green: #16a85b;
-    --green-dark: #08753b;
+    --green: #0e7d44;
+    --green-dark: #075a2f;
     --green-light: #d8f5e5;
     --green-pale: #eaf9f0;
     --gray: #707670;
@@ -128,7 +128,7 @@ a {
     height: 9px;
     background: var(--green);
     border-radius: 50%;
-    box-shadow: 0 0 0 5px rgba(22,168,91,.13);
+    box-shadow: 0 0 0 5px rgba(14,125,68,.13);
 }
 
 .hero-kicker,
@@ -533,6 +533,34 @@ a {
 }
 
 .email span {
+    color: var(--green);
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 40px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .2s ease;
+}
+
+.social-links a span {
+    color: var(--green);
+}
+
+.social-links a:hover {
+    border-color: var(--green);
     color: var(--green);
 }
 
